@@ -21,7 +21,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/pointfreeco/swift-composable-architecture",
-            from: "1.26.1"
+            from: "1.27.0"
         ),
 
         .package(path: "../Utilities"),
